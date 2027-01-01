@@ -35,7 +35,7 @@ runs:
   using: "composite"
   steps:
     - name: Setup Rust
-      uses: puniyu/setup-rust@0a687403b1b7c10191df3710ca5db1e5e592a904 # main
+      uses: puniyu/setup-rust@e378030080709d5c84a56a7d9709063f0b5d11c7 # main
       with:
         target: ${{ inputs.target }}
         cache: ${{ inputs.cache }}
